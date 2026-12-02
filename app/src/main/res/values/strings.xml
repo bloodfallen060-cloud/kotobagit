@@ -1,0 +1,9 @@
+<resources>
+    <string name="app_name">Kotoba</string>
+    <string name="offline_badge_label">Mode hors ligne • 100% local</string>
+    <string name="search_placeholder">Rechercher (kanji, kana, romaji, français)…</string>
+    <string name="nav_dictionary">Dictionnaire</string>
+    <string name="nav_radicals">Radicaux</string>
+    <string name="nav_writing">Écriture</string>
+    <string name="nav_library">Bibliothèque</string>
+</resources>

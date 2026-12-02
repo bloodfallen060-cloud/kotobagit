@@ -1,0 +1,6 @@
+{
+  "name": "Kotoba",
+  "description": "Dictionnaire japonais-français 100% hors ligne de style Larousse avec kanji, kana, romaji, exemples en contexte, origine pictographique, audio, radicaux et écriture.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
